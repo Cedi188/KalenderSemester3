@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//IREBS Semesterkalender 2026//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IREBS Semesterkalender Sommersemester 2026
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VEVENT
+UID:e19804eb-f6e1-4b0a-a725-c953e15c207e@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+SUMMARY:MASTER FRESHER‘S WELCOME
+LOCATION:Regensburg, Kosmonaut
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:38d4b5f4-13d6-4a47-8318-0cdcb84e75f4@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260414
+DTEND;VALUE=DATE:20260415
+SUMMARY:STADTRALLYE
+LOCATION:Regensburg
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:3d5a6b34-8293-4fbf-9a0e-7dc1e41a6bbc@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260424
+DTEND;VALUE=DATE:20260425
+SUMMARY:IRE|BS GRÜNDUNGSNETZWERK - FOUNDER TALK
+LOCATION:Online via Teams
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:041f113b-6b8f-4b04-a24f-218d19ad4684@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260428
+DTEND;VALUE=DATE:20260429
+SUMMARY:IRE|BS CORE PADELTURNIER
+LOCATION:Regensburg
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:c16c50a6-8ff1-4928-b561-c2fc759d3d5a@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260430
+DTEND;VALUE=DATE:20260501
+SUMMARY:STAMMTISCH
+LOCATION:Regensburg, Balboa
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:e21cbd4c-e351-45ac-826e-bb24308183bf@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260507
+SUMMARY:IRE|BS IMPULS: WOHNUNGSMÄRKTE
+LOCATION:Regensburg, Universität
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:aa390036-8169-4baf-932a-734cda513c58@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260511
+DTEND;VALUE=DATE:20260512
+SUMMARY:EXKURSION - BAYERISCHER BAUINDUSTRIEVERBAND
+LOCATION:Regensburg, Universität
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:57e5912a-3b47-4dbe-8208-734e96702ce4@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260520
+DTEND;VALUE=DATE:20260521
+SUMMARY:WORKSHOP BEOS
+LOCATION:Regensburg, Universität
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:d2084c29-3420-4147-b1b4-914760cdbf84@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260522
+DTEND;VALUE=DATE:20260523
+SUMMARY:IRE|BS CORE OPEN TENNISTURNIER
+LOCATION:Regensburg, Universität
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:b396574c-6891-4dab-b28b-498094a35a9d@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260523
+DTEND;VALUE=DATE:20260524
+SUMMARY:IRE|BS - DULT
+LOCATION:Regensburg, Hahn Zelt
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:5c4e03f6-3338-471d-ab81-f80f2a0d996a@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260602
+DTEND;VALUE=DATE:20260603
+SUMMARY:IRE|BS GRÜNDUNGSNETZWERK MATCHMAKING
+LOCATION:Regensburg
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:7597dd8c-4830-4f57-8059-86b362c7859d@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+SUMMARY:IRE|BS CORE PUBLIC VIEWING
+LOCATION:Regensburg
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:6fabe3ba-cb3c-4910-a19d-6939c31116ae@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:IRE|BS CORE PRAXISTAG
+LOCATION:Regensburg, Universität
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:882dceac-97dc-4a4e-8a45-8384fe538469@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:IRE|BS GRÜNDUNGSNETZWERK - FOUNDER TALK
+LOCATION:München
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:2710b852-6fb7-424d-b71a-d1b3eb5af4a8@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:WORKSHOP URBAN PROGRESS
+LOCATION:München
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:1d7ab4d0-a5a2-4d8d-beaa-72ee0d79e5ec@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:STAMMTISCH
+LOCATION:Regensburg, Balboa
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:d6346149-52d3-4790-b4ef-97d580e827bb@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260627
+DTEND;VALUE=DATE:20260628
+SUMMARY:IRE|BS CORE VOLLEYBALLTURNIER
+LOCATION:Regensburg, Universität
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:fd72af91-5895-4981-b460-abed5dda27f2@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260703
+DTEND;VALUE=DATE:20260704
+SUMMARY:ABSOLVENTENFEIER
+LOCATION:Regensburg, Brauhaus am Schloss
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:ccdcff48-2ac0-472a-8b06-2fa7db1f0621@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260710
+DTEND;VALUE=DATE:20260711
+SUMMARY:SUMMER REUNION
+LOCATION:München
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:4077f4c5-836d-45f6-8a4b-6869265b33c5@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:ALTSTADTLAUF
+LOCATION:Regensburg
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+BEGIN:VEVENT
+UID:da3db402-898a-4c3e-82f7-c32549480234@openai.local
+DTSTAMP:20260413T123301Z
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:IRE|BS CORE SOMMERFEST
+LOCATION:Regensburg, Universität
+DESCRIPTION:Aus dem hochgeladenen Semesterkalender übernommen. Keine Uhrzeit im PDF angegeben; daher als Ganztagestermin angelegt.
+END:VEVENT
+END:VCALENDAR
